@@ -82,7 +82,7 @@ fun ComponentShowcaseScreen(
             }
 
             KitCard(
-                title = "Lab 2-D",
+                title = "Laboratory 3",
                 subtitle = "Tap to see details",
                 expanded = expanded,
                 onExpandedChange = { expanded = it },
